@@ -10,9 +10,9 @@ series: Weihnachtszeit 2022-23
 summary: "Unbelastet fröhliche Weihnachten feiern wird dieses Jahr schwierig. Zu viel liegt uns auf der Seele. Es bräuchte eine Zeitenwende. Und tatsächlich gab's die schon: Gott ist mit uns. Das macht uns zur Hoffnungsgemeinschaft."
 source: pfarrplaner
 source_id: "336@www.pfarrplaner.de"
-cover: cover.jpg
+cover: zeitenwende.jpg
 cover_alt: "Titelbild zur Predigt \"Zeitenwende\"."
-audio: audio.mp3
+audio: zeitenwende.mp3
 audio_duration: "11:29"
 legacy_id: 336
 events:
